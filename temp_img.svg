@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffd89b"/>
+      <stop offset="1" stop-color="#19547b"/>
+    </linearGradient>
+    <style>
+      .bg{fill:url(#g)}
+      .plate{fill:#fff;opacity:0.9}
+      .fork{fill:#f2c94c}
+      .text{font-family:Arial,Helvetica,sans-serif;font-size:36px;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="800" rx="20"/>
+  <g transform="translate(90,100)">
+    <ellipse cx="420" cy="260" rx="260" ry="140" fill="#fff" opacity="0.08"/>
+    <circle cx="420" cy="240" r="120" class="plate"/>
+    <rect x="490" y="160" width="16" height="160" rx="6" class="fork" transform="rotate(18 498 240)"/>
+    <rect x="540" y="165" width="10" height="140" rx="4" class="fork" transform="rotate(12 545 235)"/>
+    <text x="40" y="420" class="text">Your Hotel & Restaurant</text>
+    <text x="40" y="470" font-size="20" fill="#f7f7f7">Showcase your dining space and attract guests</text>
+  </g>
+</svg>

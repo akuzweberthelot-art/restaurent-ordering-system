@@ -1,0 +1,47 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+    <linearGradient id="tableGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+    <linearGradient id="lightGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff9c2" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#fca5a5" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1200" height="800" rx="36" fill="url(#bg)" />
+  <rect x="120" y="120" width="960" height="540" rx="40" fill="#ffffff" stroke="#dbeafe" stroke-width="4" />
+  <rect x="180" y="180" width="200" height="260" rx="18" fill="#f8fafc" />
+  <rect x="180" y="180" width="200" height="60" rx="12" fill="#e2e8f0" />
+  <rect x="430" y="180" width="440" height="260" rx="18" fill="#f8fafc" />
+  <rect x="430" y="180" width="200" height="60" rx="12" fill="#e2e8f0" />
+  <rect x="180" y="470" width="690" height="160" rx="18" fill="#f8fafc" />
+  <rect x="220" y="500" width="140" height="110" rx="16" fill="url(#tableGradient)" />
+  <rect x="400" y="500" width="140" height="110" rx="16" fill="url(#tableGradient)" />
+  <rect x="580" y="500" width="140" height="110" rx="16" fill="url(#tableGradient)" />
+  <circle cx="470" cy="300" r="24" fill="#cbd5e1" />
+  <circle cx="530" cy="300" r="24" fill="#fbbf24" />
+  <rect x="430" y="360" width="240" height="18" rx="9" fill="#cbd5e1" />
+  <path d="M240 540C240 526.745 251.745 515 265 515H365C378.255 515 390 526.745 390 540V590H240V540Z" fill="#fde68a" />
+  <path d="M420 540C420 526.745 431.745 515 445 515H545C558.255 515 570 526.745 570 540V590H420V540Z" fill="#fde68a" />
+  <path d="M600 540C600 526.745 611.745 515 625 515H725C738.255 515 750 526.745 750 540V590H600V540Z" fill="#fde68a" />
+  <rect x="240" y="250" width="180" height="30" rx="15" fill="#f8fafc" />
+  <rect x="240" y="290" width="120" height="18" rx="9" fill="#e2e8f0" />
+  <rect x="420" y="250" width="210" height="30" rx="15" fill="#f8fafc" />
+  <rect x="420" y="290" width="160" height="18" rx="9" fill="#e2e8f0" />
+  <path d="M720 240C720 232.268 726.268 226 734 226H840C847.732 226 854 232.268 854 240V286H720V240Z" fill="#f9fafb" />
+  <circle cx="540" cy="190" r="42" fill="#fde68a" opacity="0.85" />
+  <circle cx="540" cy="190" r="20" fill="#f97316" />
+  <path d="M500 160C520 150 560 150 580 160" stroke="#f97316" stroke-width="6" stroke-linecap="round" />
+  <path d="M520 130C530 118 550 118 560 130" stroke="#f97316" stroke-width="6" stroke-linecap="round" />
+  <rect x="840" y="220" width="150" height="90" rx="18" fill="#e2e8f0" />
+  <rect x="895" y="260" width="70" height="18" rx="9" fill="#cbd5e1" />
+  <rect x="900" y="305" width="60" height="18" rx="9" fill="#cbd5e1" />
+  <rect x="140" y="160" width="360" height="20" rx="10" fill="url(#lightGlow)" />
+  <path d="M120 160L250 260" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+  <path d="M142 180L262 232" stroke="#fb7185" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+</svg>
